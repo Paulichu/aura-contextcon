@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aura ContextCon</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="glass">
+  <header>
+    <h1 id="title">Aura ContextCon</h1>
+    <p id="subtitle"></p>
+    <p class="mode" id="mode"></p>
+    <nav class="langs">
+      <button data-lang="pl">PL</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="de">DE</button>
+    </nav>
+  </header>
+
+  <section class="agents">
+    <div class="agent" id="agent-researcher"><h2></h2><p class="count">0</p></div>
+    <div class="agent" id="agent-planner"><h2></h2><p class="count">0</p></div>
+    <div class="agent" id="agent-guard"><h2></h2><p class="count">0</p></div>
+  </section>
+
+  <form id="task-form">
+    <label id="task-label" for="task"></label>
+    <input id="task" required maxlength="120" placeholder="...">
+    <button type="submit" id="run"></button>
+  </form>
+
+  <section>
+    <h2 id="memory-title"></h2>
+    <ul id="memory"></ul>
+  </section>
+
+  <section>
+    <h2 id="approvals-title"></h2>
+    <ul id="approvals"></ul>
+  </section>
+</main>
+<script src="core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
