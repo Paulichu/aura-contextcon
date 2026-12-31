@@ -1,5 +1,9 @@
 # Aura ContextCon
 
+## Project status and scope
+
+This project demonstrates a multi-agent workflow with Researcher, Planner, and Guard roles, shared memory provenance, and human approval cards. Approval decisions are logged; they do not themselves execute external actions such as sending, paying, deleting, or publishing. Review the current code and tests before relying on any capability.
+
 Three agents — **Researcher, Planner, Guard** — sharing one memory with
 provenance, built for ContextCon (Yugabyte / Meko shared-memory hackathon).
 
